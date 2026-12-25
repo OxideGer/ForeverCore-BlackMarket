@@ -36,6 +36,7 @@ An optional module for [ForeverCore](https://github.com/Karrz1/ForeverCore), a s
 ## What it needs
 
 - A ForeverCore source with the small core hooks of this module, until ForeverCore includes them: [black-market](https://github.com/OxideGer/ForeverCore/tree/hooks/black-market)
+- Optional for players: the client add-on [ForeverCore-Hub](https://github.com/OxideGer/ForeverCore-Hub), 0.3.0 beta or newer
 
 ## Install
 
@@ -61,7 +62,7 @@ Prices, places and the kinds of items are in the same file. No database changes.
 
 ## State
 
-Played on a beta server with the game client, as part of the core branch. This standalone version was started on a test server, not played yet. Not tested: every game master command in the client, and a market running for weeks.
+Played on a beta server with the game client, as part of the core branch. This standalone version was started on a test server, not played yet. Not tested: every game master command in the client, and a market running for weeks. The tab in ForeverCore Hub was checked with a simulated client only.
 
 - While `black_market.conf` is in place, the Black Market of the core is off (`BlackMarket.Enabled = 0` in that file)
 
