@@ -35,13 +35,16 @@ An optional module for [ForeverCore](https://github.com/Karrz1/ForeverCore), a s
 
 ## What it needs
 
-- Core hooks from [pull request 674](https://github.com/Karrz1/ForeverCore/pull/674)
+- A ForeverCore source with the small core hooks of this module, until ForeverCore includes them: [black-market](https://github.com/OxideGer/ForeverCore/tree/hooks/black-market)
 
 ## Install
 
-The branch [dev-ForeverCore](https://github.com/OxideGer/ForeverCore/tree/dev-ForeverCore) already contains this module and everything it needs. With it, start at step 2.
+1. In your ForeverCore source folder, get the module:
 
-1. Copy `src` and `tests` into your ForeverCore source folder
+   ```
+   git clone https://github.com/OxideGer/ForeverCore-BlackMarket.git src/modules/BlackMarket
+   ```
+
 2. Configure with the module and build the worldserver:
 
    ```
@@ -58,13 +61,13 @@ Prices, places and the kinds of items are in the same file. No database changes.
 
 ## State
 
-Played on a beta server with the game client. Not tested: every game master command in the client, and a market running for weeks.
+Played on a beta server with the game client, as part of the core branch. This standalone version was started on a test server, not played yet. Not tested: every game master command in the client, and a market running for weeks.
 
-- Market prices are used only with [ForeverCore-AuctionHouseBot](https://github.com/OxideGer/ForeverCore-AuctionHouseBot). Without it, prices follow the item level
+- While `black_market.conf` is in place, the Black Market of the core is off (`BlackMarket.Enabled = 0` in that file)
 
 ## More details
 
-- [BlackMarket](src/modules/BlackMarket/README.md)
+- [BlackMarket](docs/DETAILS.md)
 
 The notes in the module folders come from the ForeverCore source. Where they differ about testing, this page is newer.
 
