@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="images/forevercore-banner.png" alt="ForeverCore - Booty Bay Backroom" width="860">
+
 # Booty Bay Backroom
 
 **The Black Market: rare goods, open bids, no questions.**
